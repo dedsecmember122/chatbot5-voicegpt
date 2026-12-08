@@ -3,7 +3,7 @@ import pyttsx3
 import speech_recognition as sr
 import time
 
-openai.api_key = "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"
+openai.api_key = ""
 engine = pyttsx3.init()
 
 
